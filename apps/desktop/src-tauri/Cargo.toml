@@ -1,17 +1,17 @@
 [package]
-name = "kobo-desktop"
+name = "mokuri-desktop"
 version = "0.1.0"
-description = "Kōbō desktop shell"
-authors = ["Jiordi Kengne and Kōbō contributors"]
+description = "Mokuri desktop shell"
+authors = ["Jiordi Kengne and Mokuri contributors"]
 license = "Apache-2.0"
-repository = "https://github.com/usenoburi/kobo"
+repository = "https://github.com/usenoburi/mokuri"
 edition = "2024"
 rust-version = "1.90"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [lib]
-name = "kobo_desktop_lib"
+name = "mokuri_desktop_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

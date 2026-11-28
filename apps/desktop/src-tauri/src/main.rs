@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    kobo_desktop_lib::run();
+    mokuri_desktop_lib::run();
 }

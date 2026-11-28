@@ -1,6 +1,6 @@
-# Kōbō
+# Mokuri
 
-_Formerly Noburi. Existing installs keep their data: it moves to the Kōbō folder on first start._
+_Formerly Kōbō, and before that Noburi. Existing installs keep their data: it moves to the Mokuri folder on first start._
 
 **Your agents, at work.** A local-first, open source desktop studio for directing Claude Code agents from a cozy pixel office.
 
@@ -10,7 +10,7 @@ _Formerly Noburi. Existing installs keep their data: it moves to the Kōbō fold
 > Each mission chooses what its agents inherit from your Claude Code setup (settings, hooks, MCP servers, skills).
 > See `docs/DECISIONS.md`.
 >
-> Next: Kōbō is becoming a management game where you lead a team of real Claude Code agents. See
+> Next: Mokuri is becoming a management game where you lead a team of real Claude Code agents. See
 > `docs/GAME_DESIGN.md`.
 
 ## Develop
@@ -59,10 +59,10 @@ docs              design and decisions
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-The Kōbō name, logo and app icon are not covered by the licence. Third-party logos in
+The Mokuri name, logo and app icon are not covered by the licence. Third-party logos in
 `assets/vendor/svgl/` belong to their owners.
 
 ## Support
 
-Kōbō is free. If it helps you, you can [buy the maintainer a coffee](https://buymeacoffee.com/jiordiviera),
+Mokuri is free. If it helps you, you can [buy the maintainer a coffee](https://buymeacoffee.com/jiordiviera),
 entirely optional, nothing is locked behind it.

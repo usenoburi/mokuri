@@ -8,13 +8,13 @@ const only =
     paths.includes(p);
 
 describe("findClaudeExecutable", () => {
-  it("prefers KOBO_CLAUDE_BIN and never falls back when it is wrong", () => {
-    expect(findClaudeExecutable({ KOBO_CLAUDE_BIN: "/x/claude" }, only("/x/claude"))).toBe(
+  it("prefers MOKURI_CLAUDE_BIN and never falls back when it is wrong", () => {
+    expect(findClaudeExecutable({ MOKURI_CLAUDE_BIN: "/x/claude" }, only("/x/claude"))).toBe(
       "/x/claude",
     );
     expect(
       findClaudeExecutable(
-        { KOBO_CLAUDE_BIN: "/missing", PATH: "/usr/bin" },
+        { MOKURI_CLAUDE_BIN: "/missing", PATH: "/usr/bin" },
         only("/usr/bin/claude"),
       ),
     ).toBeNull();

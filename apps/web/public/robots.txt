@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kobo.noburi.space/sitemap.xml
+Sitemap: https://mokuri.noburi.space/sitemap.xml

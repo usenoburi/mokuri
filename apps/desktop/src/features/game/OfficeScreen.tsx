@@ -494,7 +494,7 @@ export function OfficeScreen({
                 Open on GitHub
               </button>
               <span className="text-sm text-[#A7B3BE]">
-                Works on a branch in Kōbō&apos;s own clone. Every push asks you first.
+                Works on a branch in Mokuri&apos;s own clone. Every push asks you first.
               </span>
             </div>
           </section>

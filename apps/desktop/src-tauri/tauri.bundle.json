@@ -13,7 +13,7 @@
     "longDescription": "Local-first desktop studio for directing Claude Code agents. Requires the Claude Code CLI.",
     "category": "DeveloperTool",
     "license": "Apache-2.0",
-    "publisher": "Kōbō contributors",
-    "homepage": "https://github.com/usenoburi/kobo"
+    "publisher": "Mokuri contributors",
+    "homepage": "https://github.com/usenoburi/mokuri"
   }
 }
