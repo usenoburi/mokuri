@@ -1,5 +1,8 @@
 # Mokuri
 
+> **Archived (November 2026).** Mokuri is no longer maintained. The code stays here, read-only, under the
+> Apache-2.0 licence: fork it if it is useful to you.
+
 _Formerly Kōbō, and before that Noburi. Existing installs keep their data: it moves to the Mokuri folder on first start._
 
 **Your agents, at work.** A local-first, open source desktop studio for directing Claude Code agents from a cozy pixel office.
