@@ -30,6 +30,6 @@ edit("apps/desktop/src-tauri/Cargo.toml", (s) =>
   s.replace(/^version = "[^"]+"/m, `version = "${version}"`),
 );
 edit("apps/desktop/src-tauri/Cargo.lock", (s) =>
-  s.replace(/(name = "kobo-desktop"\nversion = )"[^"]+"/, `$1"${version}"`),
+  s.replace(/(name = "mokuri-desktop"\nversion = )"[^"]+"/, `$1"${version}"`),
 );
 console.log(`Version set to ${version}`);

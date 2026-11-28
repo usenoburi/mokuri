@@ -24,7 +24,7 @@ export const EventType = z.enum([
 ]);
 export type EventType = z.infer<typeof EventType>;
 
-export const KoboEvent = z.object({
+export const MokuriEvent = z.object({
   id: z.string().min(1),
   missionId: z.string().min(1),
   runId: z.string().optional(),
@@ -34,4 +34,4 @@ export const KoboEvent = z.object({
   /** Monotonic per mission; used to order and de-duplicate. */
   sequence: z.number().int().nonnegative(),
 });
-export type KoboEvent = z.infer<typeof KoboEvent>;
+export type MokuriEvent = z.infer<typeof MokuriEvent>;

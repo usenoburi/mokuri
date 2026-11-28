@@ -3,7 +3,7 @@
 const badge = document.querySelector<HTMLElement>("[data-release-version]");
 
 if (badge) {
-  fetch("https://api.github.com/repos/usenoburi/kobo/releases/latest", {
+  fetch("https://api.github.com/repos/usenoburi/mokuri/releases/latest", {
     headers: { Accept: "application/vnd.github+json" },
   })
     .then((response) => (response.ok ? response.json() : null))

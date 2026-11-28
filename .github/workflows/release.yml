@@ -106,10 +106,10 @@ jobs:
         run: |
           bundle=apps/desktop/src-tauri/target/release/bundle
           mkdir -p out
-          cp "$bundle/appimage/Kobo_${VERSION}_amd64.AppImage" "$bundle/deb/Kobo_${VERSION}_amd64.deb" out/
+          cp "$bundle/appimage/Mokuri_${VERSION}_amd64.AppImage" "$bundle/deb/Mokuri_${VERSION}_amd64.deb" out/
           # Stable names, so releases/latest/download/... on the website always works.
-          cp "out/Kobo_${VERSION}_amd64.AppImage" out/Kobo_amd64.AppImage
-          cp "out/Kobo_${VERSION}_amd64.deb" out/Kobo_amd64.deb
+          cp "out/Mokuri_${VERSION}_amd64.AppImage" out/Mokuri_amd64.AppImage
+          cp "out/Mokuri_${VERSION}_amd64.deb" out/Mokuri_amd64.deb
           (cd out && sha256sum * > SHA256SUMS)
           ls -l out
 
@@ -122,7 +122,7 @@ jobs:
         run: |
           gh release create "v$VERSION" out/* \
             --target "$GITHUB_SHA" \
-            --title "Kōbō $VERSION (alpha)" \
+            --title "Mokuri $VERSION (alpha)" \
             --latest \
             --generate-notes \
             ${PREVIOUS:+--notes-start-tag "$PREVIOUS"}

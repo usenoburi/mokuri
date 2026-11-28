@@ -1,11 +1,11 @@
-# Kōbō website
+# Mokuri website
 
-The public site at https://kobo.noburi.space: `index.html` (landing) and `download.html`, two
+The public site at https://mokuri.noburi.space: `index.html` (landing) and `download.html`, two
 static pages built with Vite+. Pixel art comes from the repository's `assets/`.
 
 ```bash
-pnpm --filter @kobo/web dev
-pnpm --filter @kobo/web build
+pnpm --filter @mokuri/web dev
+pnpm --filter @mokuri/web build
 ```
 
 Deploys run on Vercel (project `noburi`, team `useburoo`) from GitHub: every push to `main`

@@ -9,7 +9,7 @@ import {
   EventType,
   MissionStatus,
   TaskStatus,
-} from "@kobo/core";
+} from "@mokuri/core";
 import { z } from "zod";
 
 export interface MissionRow {
@@ -116,7 +116,7 @@ create table if not exists artifacts (
 );
 `;
 
-/** Data folder per OS, under the given folder name ("Kobo" on macOS/Windows, lowercase on Linux). */
+/** Data folder per OS, under the given folder name ("Mokuri" on macOS/Windows, lowercase on Linux). */
 function dataFolder(name: string, env: NodeJS.ProcessEnv, platform: NodeJS.Platform): string {
   const home = homedir();
   if (platform === "darwin") return join(home, "Library", "Application Support", name);
@@ -124,28 +124,31 @@ function dataFolder(name: string, env: NodeJS.ProcessEnv, platform: NodeJS.Platf
   return join(env["XDG_DATA_HOME"] ?? join(home, ".local", "share"), name.toLowerCase());
 }
 
-/** Default data location per OS; KOBO_DATA_DIR (or the older NOBURI_DATA_DIR) overrides it. */
+/** Default data location per OS; MOKURI_DATA_DIR (or the older KOBO_DATA_DIR, NOBURI_DATA_DIR) overrides it. */
 export function defaultDatabasePath(
   env: NodeJS.ProcessEnv = process.env,
   platform: NodeJS.Platform = process.platform,
 ): string {
-  const override = env["KOBO_DATA_DIR"] ?? env["NOBURI_DATA_DIR"];
-  if (override) return join(override, "kobo.db");
-  return join(dataFolder("Kobo", env, platform), "kobo.db");
+  const override = env["MOKURI_DATA_DIR"] ?? env["KOBO_DATA_DIR"] ?? env["NOBURI_DATA_DIR"];
+  if (override) return join(override, "mokuri.db");
+  return join(dataFolder("Mokuri", env, platform), "mokuri.db");
 }
 
-/** Where the app kept its data while it was called Noburi. */
-export function legacyDatabasePath(
+/** Where the app kept its data under its earlier names, newest first: Kōbō, then Noburi. */
+export function legacyDatabasePaths(
   env: NodeJS.ProcessEnv = process.env,
   platform: NodeJS.Platform = process.platform,
-): string {
-  const override = env["KOBO_DATA_DIR"] ?? env["NOBURI_DATA_DIR"];
-  if (override) return join(override, "noburi.db");
-  return join(dataFolder("Noburi", env, platform), "noburi.db");
+): string[] {
+  const override = env["MOKURI_DATA_DIR"] ?? env["KOBO_DATA_DIR"] ?? env["NOBURI_DATA_DIR"];
+  if (override) return [join(override, "kobo.db"), join(override, "noburi.db")];
+  return [
+    join(dataFolder("Kobo", env, platform), "kobo.db"),
+    join(dataFolder("Noburi", env, platform), "noburi.db"),
+  ];
 }
 
 /**
- * Moves the data of a Noburi install to the Kōbō location, once: the whole folder (database and
+ * Moves the data of a Kōbō or Noburi install to the Mokuri location, once: the whole folder (database and
  * repository clones), then the database files to their new name. Does nothing when the new
  * database already exists or there is nothing to move.
  */

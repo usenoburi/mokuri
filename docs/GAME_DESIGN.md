@@ -1,6 +1,6 @@
-# Kōbō: game design
+# Mokuri: game design
 
-Kōbō is a management game where you are the project lead and your staff are real Claude Code agents.
+Mokuri is a management game where you are the project lead and your staff are real Claude Code agents.
 Like a studio tycoon game, except the work done in the game is real: real issues, real branches, real pull
 requests.
 
@@ -35,7 +35,7 @@ may wander.
 
 ## GitHub
 
-- Everything goes through the user's own `gh` login. Kōbō stores no token.
+- Everything goes through the user's own `gh` login. Mokuri stores no token.
 - Reading (issues, pull requests, checks, comments) never asks.
 - Writing (push, open a pull request, comment) always asks, as above. Merge stays with the player.
 - GitLab merge requests later, through `glab`, behind the same "forge" interface.
